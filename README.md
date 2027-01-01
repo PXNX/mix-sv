@@ -1,3 +1,5 @@
+> **Archived:** This repository is superseded by the NewsMix tool in [mn-sv](https://github.com/militaernews/mn-sv). Development continues there; this repository is kept read-only for history.
+
 # sv
 
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
